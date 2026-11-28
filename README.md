@@ -1,30 +1,22 @@
-# Pedro Viegas – Portfólio
+# Portfólio Pedro Viegas
 
-Site portfólio bilíngue (português e inglês) de Pedro Viegas, engenheiro de software sênior full stack.
+Branding e site portfólio bilíngue criados para **Pedro Viegas**, engenheiro de software full stack, como projeto de extensão do curso [seu curso] da UNIASSELVI (projeto "Design e desenvolvimento local", novembro de 2026).
 
-Feito com HTML, CSS e JavaScript puros, sem build e sem dependências.
+🔗 **Site:** https://oinathaliagoncalves.github.io/portfolio-pedro-viegas
 
-## Estrutura
+## Sobre o projeto
 
-```
-index.html          página do site
-styles.css          estilos (cores e fontes da marca)
-app.js              textos PT/EN, projetos, pastas e animação dos pontos do hero
-favicon.svg         monograma PV
-assets/
-  titles/           títulos pixelados (Instrument Serif itálica) em SVG
-  projects/         imagens dos projetos
-  dots-data.js      dados da foto usada nos pontos interativos do hero
-  pedro-viegas-cv-fullstack.pdf
-```
+O Pedro tem 10 anos de experiência e trabalha para empresas do Brasil, dos Estados Unidos e da Europa, mas não tinha marca, site nem portfólio para mostrar seu trabalho. A proposta foi criar uma identidade visual e um site que transmitissem a senioridade dele e o ajudassem a ser encontrado por novos clientes nas áreas de full stack, front-end e games.
 
-## Rodar localmente
+O processo seguiu o Design Thinking: entrevistas, diagnóstico, moodboard, wireframes à mão e várias rodadas de ajustes com o cliente. O resultado inclui logotipo, paleta, tipografia, manual de marca, site em português e inglês, banner e modelos de post para o LinkedIn.
 
-Abra o `index.html` no navegador, ou rode um servidor simples na pasta:
+## Como foi
 
-```
-python3 -m http.server 8000
-```
+Já tinha feito sites de portfólio antes, mas este foi o primeiro para um cliente real. O maior aprendizado foi o poder de um bom moodboard: reunir as ideias em um só lugar abriu espaço para conversas e sugestões que transformaram o projeto, como as pastas que separam os públicos e a foto em pontos que se mexem com o mouse no topo do site.
 
-e acesse http://localhost:8000.
+## Detalhes técnicos
 
+- HTML, CSS e JavaScript puros, sem frameworks
+- Títulos em Instrument Serif itálica, convertida em pixels
+- Animação de pontos do hero feita com canvas
+- Troca de idioma PT/EN e layout responsivo para celular
