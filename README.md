@@ -28,15 +28,3 @@ python3 -m http.server 8000
 
 e acesse http://localhost:8000.
 
-## Publicar no GitHub Pages
-
-1. Suba estes arquivos para a raiz de um repositório no GitHub.
-2. No repositório, vá em **Settings → Pages**.
-3. Em **Build and deployment**, escolha **Deploy from a branch**, a branch `main` e a pasta `/ (root)`.
-4. Salve. Em cerca de um minuto o site fica disponível em `https://<seu-usuario>.github.io/<nome-do-repositorio>/`.
-
-## Editar conteúdo
-
-- **Textos:** objeto `T` no começo do `app.js` (português em `pt`, inglês em `en`).
-- **Projetos:** objetos `PROJECT_META` (links, imagem e tags) e `PROJECTS` (textos) no `app.js`. Para mudar em quais pastas cada projeto aparece, edite `LISTS`.
-- **Skills e contatos:** listas `SKILLS` e `CONTACTS` no `app.js`.
